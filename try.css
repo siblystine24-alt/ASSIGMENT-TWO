@@ -1,0 +1,44 @@
+p{
+color: blue;
+background:orange ;
+padding: 20px;
+text-overflow: inherit;
+text-indent: 20%;
+}
+body{
+    background-color: aquamarine;
+    border-color: blueviolet;
+    border-style: solid;
+    padding: 20px;
+}
+h1{
+    color: brown;
+    background-color: bisque;
+    padding: 20px;
+    text-transform: capitalize;
+    font-display: block;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.featurs{
+    border: rgb(197, 168, 101);
+    width: 50%;
+    align: center;
+}
+.featurs th{
+    border: 2px solid;
+    background-color:burlywood;
+    padding: 20px;
+}
+.featurs td{
+    border: 2px solid;
+    background-color:olivedrab ;
+    padding: 20px;
+}
+h3{
+    text-decoration: solid; 
+text-align: center;
+color: blue;
+font-style: italic;
+font-size: large;
+font-family: Arial, Helvetica, sans-serif;
+}
